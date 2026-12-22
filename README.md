@@ -4,11 +4,11 @@ The final poster from every Do Quantum team. Pick a chapter, then a cohort, then
 
 | Chapter | Cohort |
 | - | - |
-| UMD | [Cohort 3 (2026-2027)](UMD/Cohort%203%20%282026-2027%29) |
+| UMD | [Cohort 3 (2026-2027)](UMD/Cohort%203%20%282026-2027%29), in progress |
 | UMD | [Cohort 2 (2025-2026)](UMD/Cohort%202%20%282025-2026%29) |
 | UMD | [Cohort 1 (2024-2025)](UMD/Cohort%201%20%282024-2025%29) |
-| UCLA | [Cohort 1 (2026-2027)](UCLA/Cohort%201%20%282026-2027%29) |
-| UVA | [Cohort 1 (2026-2027)](UVA/Cohort%201%20%282026-2027%29) |
+| UCLA | [Cohort 1 (2026-2027)](UCLA/Cohort%201%20%282026-2027%29), in progress |
+| UVA | [Cohort 1 (2026-2027)](UVA/Cohort%201%20%282026-2027%29), in progress |
 
 ## Add a poster
 
