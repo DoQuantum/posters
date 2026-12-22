@@ -2,8 +2,6 @@
 
 | Team | Track | Research question | Poster |
 | - | - | - | - |
-| _blank_ | _blank_ | _blank_ | Due in spring 2027 |
-
-Team names are still needed.
+| Coming soon | Coming soon | Coming soon | Due in spring 2027 |
 
 When a poster is final and the team agrees, make a folder with the team's name, put `poster.pdf` in it, and link it in the table.

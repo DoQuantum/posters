@@ -2,16 +2,16 @@
 
 | Team | Project | Poster |
 | - | - | - |
-| Particle Party Animals | Qudit mapping and circuit optimization | Not found yet |
-| The Colonels | WALMO: Quantum-Hybrid Sentiment Analysis | Found, needs the team's OK |
-| Qubit Qollectors | Optimizing Qubit-to-Ququart Mappings for Efficient Quantum Computation | Found, needs the team's OK |
-| Apollo | Control pulses for superconducting qubits using spiking neural networks | Not found yet |
-| 5 | Optimal Compiler for Neutral Atom Systems | Found, needs the team's OK |
-| Planck Pioneers | More Accurate Quantum Attention Mechanisms | Found, needs the team's OK |
-| Team Infinity | Portfolio Optimization | Not found yet |
-| OATH | Generative QML for Novel Material Discovery | Found, needs the team's OK |
-| NeuroQu | Quantum-enhanced neural mapping | Not found yet |
-| Entanglement Explorers | Benchmarking Post Quantum Cryptography Implementations | Found, needs the team's OK |
+| Particle Party Animals | Qudit mapping and circuit optimization | Coming soon |
+| The Colonels | WALMO: Quantum-Hybrid Sentiment Analysis | Coming soon |
+| Qubit Qollectors | Optimizing Qubit-to-Ququart Mappings for Efficient Quantum Computation | Coming soon |
+| Apollo | Control pulses for superconducting qubits using spiking neural networks | Coming soon |
+| 5 | Optimal Compiler for Neutral Atom Systems | Coming soon |
+| Planck Pioneers | More Accurate Quantum Attention Mechanisms | Coming soon |
+| Team Infinity | Portfolio Optimization | Coming soon |
+| OATH | Generative QML for Novel Material Discovery | Coming soon |
+| NeuroQu | Quantum-enhanced neural mapping | Coming soon |
+| Entanglement Explorers | Benchmarking Post Quantum Cryptography Implementations | Coming soon |
 
 These teams started in spring 2025 and could present at the May 1, 2026 symposium.
 
