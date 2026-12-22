@@ -4,14 +4,14 @@
 | - | - | - |
 | Particle Party Animals | Qudit mapping and circuit optimization | Coming soon |
 | The Colonels | WALMO: Quantum-Hybrid Sentiment Analysis | Coming soon |
-| Qubit Qollectors | Optimizing Qubit-to-Ququart Mappings for Efficient Quantum Computation | Coming soon |
+| [Qubit Qollectors](Qubit%20Qollectors) | Efficient Qubit to Ququart Mapping Using Graph Pairing Algorithms | [Poster](Qubit%20Qollectors/poster.pdf) |
 | Apollo | Control pulses for superconducting qubits using spiking neural networks | Coming soon |
-| 5 | Optimal Compiler for Neutral Atom Systems | Coming soon |
+| [5](5) | Optimal Compiler for Neutral Atom Systems | [Poster](5/poster.pdf) |
 | Planck Pioneers | More Accurate Quantum Attention Mechanisms | Coming soon |
 | Team Infinity | Portfolio Optimization | Coming soon |
-| OATH | Generative QML for Novel Material Discovery | Coming soon |
+| [OATH](OATH) | A First-Principles-Guided Generative Pipeline for Quantum Materials Discovery | [Poster](OATH/poster.pdf) |
 | NeuroQu | Quantum-enhanced neural mapping | Coming soon |
-| Entanglement Explorers | Benchmarking Post Quantum Cryptography Implementations | Coming soon |
+| [Entanglement Explorers](Entanglement%20Explorers) | Benchmarking Post Quantum Cryptography Schemes | [Poster](Entanglement%20Explorers/poster.pdf) |
 
 These teams started in spring 2025 and could present at the May 1, 2026 symposium.
 

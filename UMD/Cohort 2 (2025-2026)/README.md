@@ -2,12 +2,12 @@
 
 | Team | Project | Poster |
 | - | - | - |
-| QLearn | Geometry-Aware Optimization for Scalable Quantum Machine Learning | Coming soon |
-| Quantumquest | Quantum Circuit Simulation with Decision Diagrams | Coming soon |
-| Really Cool Name | Reversing the Measure and Reprogram Result | Coming soon |
-| Bloch & Co | Quantum Circuit Readout Mechanisms | Coming soon |
-| Life Sciences All Star | Quantum-Safe Pharma Data Protection | Coming soon |
-| Quantum Apex | Optimizing the Global Plasma Supply Chain | Coming soon |
+| [QLearn](QLearn) | Testing Quantum Machine Learning Optimization on Topological Spaces | [Poster](QLearn/poster.pdf) |
+| [Quantumquest](Quantumquest) | Simulation with Decision Diagrams | [Poster](Quantumquest/poster.pdf) |
+| [Really Cool Name](Really%20Cool%20Name) | Reversing The Measure and Reprogram Result | [Poster](Really%20Cool%20Name/poster.png) |
+| [Bloch & Co](Bloch%20%26%20Co) | Improving Fidelity and Scalability in Modern Superconducting Qubit Architectures | [Poster](Bloch%20%26%20Co/poster.pdf) |
+| [Life Sciences All Star](Life%20Sciences%20All%20Star) | Secure Pharmacovigilance with ML-KEM and ML-DSA | [Poster](Life%20Sciences%20All%20Star/poster.pdf) |
+| [Quantum Apex](Quantum%20Apex) | Optimizing the Global Plasma Supply Chain | [Poster](Quantum%20Apex/poster.pdf) |
 | Qbit | Parallel Quantum Networking | Coming soon |
 | QuantaFi | Improving the Black-Scholes algorithm using quantum computing | Coming soon |
 | Quantum Capital | Coming soon | Coming soon |
