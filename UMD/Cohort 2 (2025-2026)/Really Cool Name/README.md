@@ -1,7 +1,3 @@
 # Really Cool Name
 
-**Reversing The Measure and Reprogram Result**
-
-Adeev Wohl, Rye Strand
-
-[Open the poster](poster.png)
+[![Reversing The Measure and Reprogram Result, by Adeev Wohl, Rye Strand](poster.jpg)](poster.png)

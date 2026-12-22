@@ -2,8 +2,8 @@
 
 **In progress.** Posters are due in spring 2027.
 
-| Team | Track | Research question | Poster |
-| - | - | - | - |
-| In progress | In progress | In progress | In progress |
+| Team | Track | Research question |
+| - | - | - |
+| In progress | In progress | In progress |
 
-When a poster is final and the team agrees, make a folder with the team's name, put `poster.pdf` in it, and link it in the table.
+To add a poster, follow [the steps on the front page](../../README.md#add-a-poster).

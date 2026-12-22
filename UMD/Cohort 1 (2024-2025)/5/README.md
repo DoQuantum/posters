@@ -1,7 +1,3 @@
 # 5
 
-**Optimal Compiler for Neutral Atom Systems**
-
-Zarif Gudikal, Wilson Smith
-
-[Open the poster](poster.pdf)
+[![Optimal Compiler for Neutral Atom Systems, by Zarif Gudikal, Wilson Smith](poster.jpg)](poster.pdf)

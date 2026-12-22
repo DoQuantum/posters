@@ -1,7 +1,3 @@
 # Quantumquest
 
-**Simulation with Decision Diagrams**
-
-Killian Aubry, Noah Hellersila, Benjamin Sadorra
-
-[Open the poster](poster.pdf)
+[![Simulation with Decision Diagrams, by Killian Aubry, Noah Hellersila, Benjamin Sadorra](poster.jpg)](poster.pdf)

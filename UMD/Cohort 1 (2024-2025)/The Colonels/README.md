@@ -1,7 +1,3 @@
 # The Colonels
 
-**WALMO: Quantum BERT**
-
-Mohe Edeen Abu Maizer, Alhassan Nakib, Wilson Smith
-
-[Open the poster](poster.pdf)
+[![WALMO: Quantum BERT, by Mohe Edeen Abu Maizer, Alhassan Nakib, Wilson Smith](poster.jpg)](poster.pdf)

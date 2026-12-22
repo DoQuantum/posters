@@ -12,18 +12,18 @@ The final poster from every Do Quantum team. Pick a chapter, then a cohort, then
 
 ## Add a poster
 
-1. Open your chapter's cohort folder.
-2. Click **Add file**, then **Create new file**. Type `Team name/README.md`, write the team's members and research question, and save.
-3. Open the new team folder. Click **Add file**, then **Upload files**, and add the final poster as `poster.pdf`.
-4. Add the team to the table on the cohort's page.
+1. Save the final poster twice: as `poster.pdf`, and as a picture named `poster.jpg`.
+2. Open your chapter's cohort folder. Click **Add file**, then **Create new file**. Name it `Team name/README.md`, paste the two lines below with your team's name, and save.
+3. Open the new team folder. Click **Add file**, then **Upload files**, and add both files.
+4. Link the team in the table on the cohort's page.
 
 ```
-UMD/
-  Cohort 3 (2026-2027)/
-    Team name/
-      README.md    members and research question
-      poster.pdf   the final poster
+# Team name
+
+[![Poster title, by the team's members](poster.jpg)](poster.pdf)
 ```
+
+The team's page then shows the poster. Clicking it opens the full-size file.
 
 Drafts stay in the team's Google Drive folder. Only the final poster goes here.
 
